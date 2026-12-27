@@ -2,6 +2,7 @@
 name = "zap"
 version = "0.3.2"
 edition = "2021"
+rust-version = "1.101"
 description = "Portable multithreaded PPMd archiver"
 default-run = "zap"
 license = "MIT OR Apache-2.0"
